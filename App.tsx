@@ -26,7 +26,7 @@ interface Appointment {
   service?: Service;
 }
 
-const API_URL = 'https://agendapro-web-six.vercel.app';
+const API_URL = 'https://agendapro-rho-six.vercel.app';
 
 export default function App() {
   const [appointments, setAppointments] = useState<Appointment[]>([]);
