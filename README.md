@@ -60,5 +60,5 @@ npx expo start
 ## 👩‍💻 Desenvolvido por
 
 **Ingrid Ferdinando**  
-* GitHub: https://github.com
-* LinkedIn: https://linkedin.com
+* GitHub: https://github.com/ingrid1322
+* LinkedIn: https://www.linkedin.com/in/ingrid-ferdinando-7129853b6/
